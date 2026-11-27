@@ -73,6 +73,11 @@ Adding `send_email` or a risk score above the configured threshold moves the wor
 
 This is a synthetic reference implementation created to demonstrate architecture patterns. It contains no client code, credentials, data, or confidential prompts.
 
+## Related writing
+
+- [Five Ways an Unreviewed AI Architecture Breaks in Production](https://abuzar18.github.io/blog/ai-architecture-review-failure-modes/): excessive agency, approval steps and retries that do the work twice
+- [production-ai-notes](https://github.com/abuzar18/production-ai-notes): runnable scripts for agent context growth and fan-out tail latency
+
 ## License
 
 MIT
